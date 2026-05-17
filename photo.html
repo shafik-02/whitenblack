@@ -1,0 +1,1549 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Whitenblack Studio | Wedding Photography & Bridal Makeup in Chennai
+    </title>
+
+    <meta
+      name="description"
+      content="Whitenblack Studio in Neelankarai, Chennai offers professional wedding photography, bridal makeup, candid photography, event photography, hairstyle services, and saree draping for weddings and special occasions."
+    />
+
+    <meta
+      name="keywords"
+      content="Wedding Photography Chennai, Bridal Makeup Chennai, Candid Photography, Wedding Photographer in Neelankarai, Bridal Makeup Artist Chennai, Event Photography, Hairstyle Services, Saree Draping, Whitenblack Studio"
+    />
+
+    <meta name="author" content="Whitenblack Studio" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="assets/css/themify-icons.css" rel="stylesheet" />
+    <link href="assets/css/flaticon-set.css" rel="stylesheet" />
+    <link href="assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="assets/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="assets/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.css" rel="stylesheet" />
+    <link href="assets/css/validnavs.css" rel="stylesheet" />
+    <link href="assets/css/helper.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="assets/css/responsive.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+  </head>
+  <body>
+    <!-- ═══ HEADER ═══ -->
+    <!-- ═══ HEADER ═══ -->
+    <header id="site-header">
+      <div class="header-inner">
+        <!--  LOGO FIXED (IMAGE) -->
+        <a href="#" class="logo" aria-label="Whitenblack Studio Home">
+          <img src="assets/img/logo/logo-2.png" alt="Whitenblack Photography" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main Navigation">
+          <a href="index.html">Home</a>
+
+          <div class="nav-dropdown">
+            <a href="#services">Services ▾</a>
+            <div class="dropdown-menu">
+              <a href="photo.html">Wedding Photography</a>
+              <a href="makeup.html">Bridal Makeup</a>
+              <!-- <a href="#services">Engagement Shoots</a>
+        <a href="#services">Pre-Wedding</a> -->
+            </div>
+          </div>
+
+          <!-- <a href="#gallery">Portfolio</a> -->
+          <a href="#testimonials">Reviews</a>
+          <a href="enquiry.html" class="nav-book-btn">Book Now</a>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Mobile Navigation"
+        role="navigation"
+      >
+        <a href="#hero" class="mobile-link">Home</a>
+        <a href="photo.html" class="mobile-link">Photography</a>
+        <a href="makeup.html" class="mobile-link">Bridal Makeup</a>
+
+        <a href="#finalcta" class="m-book mobile-link">Book Your Date</a>
+      </nav>
+    </header>
+
+    <style>
+      /* ─── CSS Variables ─────────────────────────────────────────────── */
+      :root {
+        --deep-green: #0d1f17;
+        --mid-green: #122a1e;
+        --light-green: #1a3d2b;
+        --accent-green: #1f4d35;
+        --gold: #c9a84c;
+        --gold-light: #e8c97a;
+        --gold-pale: #f0dfa0;
+        --gold-muted: #8c6f2f;
+        --ivory: #f5f0e8;
+        --ivory-muted: #d4cfc5;
+        --white: #ffffff;
+        --overlay-dark: rgba(10, 20, 14, 0.82);
+        --overlay-mid: rgba(10, 20, 14, 0.55);
+        --gold-glow: rgba(201, 168, 76, 0.18);
+        --gold-glow-str: rgba(201, 168, 76, 0.45);
+
+        --font-display: "Cinzel", serif;
+        --font-body: "Cormorant Garamond", serif;
+        --font-sans: "Lato", sans-serif;
+
+        --ease-premium: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+
+      /* ─── Reset & Base ──────────────────────────────────────────────── */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--deep-green);
+        color: var(--ivory);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      /* ══════════════════════════════════════════════════════════════════
+       SECTION 1 — BREADCRUMB
+    ══════════════════════════════════════════════════════════════════ */
+
+      .breadcrumb-section {
+        background: var(--deep-green);
+        position: relative;
+        padding: 90px 40px 80px;
+        text-align: center;
+        overflow: hidden;
+      }
+
+      /* Decorative radial glow behind the heading */
+      .breadcrumb-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 60% 55% at 50% 50%,
+          rgba(201, 168, 76, 0.09) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      /* Subtle corner ornament lines */
+      .breadcrumb-section::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          var(--gold) 30%,
+          var(--gold-light) 50%,
+          var(--gold) 70%,
+          transparent 100%
+        );
+      }
+
+      .breadcrumb__inner {
+        position: relative;
+        z-index: 2;
+        max-width: 780px;
+        margin: 0 auto;
+        animation: bc-fade-in 1s var(--ease-premium) both;
+      }
+
+      @keyframes bc-fade-in {
+        from {
+          opacity: 0;
+          transform: translateY(28px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .breadcrumb__studio-label {
+        display: inline-block;
+        font-family: var(--font-sans);
+        font-size: 0.68rem;
+        font-weight: 300;
+        letter-spacing: 0.38em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 22px;
+        opacity: 0;
+        animation: bc-fade-in 0.8s 0.2s var(--ease-premium) forwards;
+      }
+
+      .breadcrumb__studio-label span {
+        display: inline-block;
+        width: 28px;
+        height: 1px;
+        background: var(--gold-muted);
+        vertical-align: middle;
+        margin: 0 10px;
+        opacity: 0.6;
+      }
+
+      .breadcrumb__heading {
+        font-family: var(--font-display);
+        font-size: clamp(2.6rem, 6vw, 4.4rem);
+        font-weight: 500;
+        letter-spacing: 0.06em;
+        color: var(--ivory);
+        line-height: 1.1;
+        margin-bottom: 10px;
+        opacity: 0;
+        animation: bc-fade-in 0.9s 0.35s var(--ease-premium) forwards;
+      }
+
+      .breadcrumb__heading em {
+        font-style: italic;
+        color: var(--gold-light);
+      }
+
+      /* Gold thin divider */
+      .breadcrumb__divider {
+        width: 120px;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+        margin: 28px auto 26px;
+        opacity: 0;
+        animation: bc-fade-in 0.8s 0.5s var(--ease-premium) forwards;
+      }
+
+      .breadcrumb__divider-diamond {
+        display: block;
+        width: 6px;
+        height: 6px;
+        background: var(--gold);
+        transform: rotate(45deg);
+        margin: -4px auto 0;
+      }
+
+      /* Breadcrumb trail */
+      .breadcrumb__trail {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        opacity: 0;
+        animation: bc-fade-in 0.8s 0.65s var(--ease-premium) forwards;
+      }
+
+      .breadcrumb__crumb {
+        font-family: var(--font-sans);
+        font-size: 0.72rem;
+        font-weight: 300;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ivory-muted);
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .breadcrumb__crumb:hover {
+        color: var(--gold);
+      }
+
+      .breadcrumb__crumb--active {
+        color: var(--gold);
+        cursor: default;
+      }
+
+      .breadcrumb__sep {
+        color: var(--gold-muted);
+        font-size: 0.7rem;
+        opacity: 0.6;
+      }
+
+      /* Bottom border line */
+      .breadcrumb__bottom-line {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          var(--accent-green) 30%,
+          var(--accent-green) 70%,
+          transparent 100%
+        );
+      }
+
+      /* ══════════════════════════════════════════════════════════════════
+       SECTION 2 — PREMIUM GALLERY
+    ══════════════════════════════════════════════════════════════════ */
+      /* ══════════════════════════════════════════════════════════════════
+   SECTION 2 — PREMIUM GALLERY
+══════════════════════════════════════════════════════════════════ */
+
+      .gallery-section {
+        background: var(--mid-green);
+        position: relative;
+        padding: 110px 40px 130px;
+        overflow: hidden;
+      }
+
+      .gallery-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 80% 50% at 20% 20%,
+            rgba(201, 168, 76, 0.05) 0%,
+            transparent 60%
+          ),
+          radial-gradient(
+            ellipse 60% 40% at 80% 80%,
+            rgba(201, 168, 76, 0.04) 0%,
+            transparent 55%
+          );
+        pointer-events: none;
+      }
+
+      /* ── Section Header ── */
+      .gallery-header {
+        text-align: center;
+        max-width: 640px;
+        margin: 0 auto 72px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .gallery-header__kicker {
+        font-family: var(--font-sans);
+        font-size: 0.65rem;
+        font-weight: 300;
+        letter-spacing: 0.42em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 18px;
+      }
+
+      .gallery-header__title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 400;
+        letter-spacing: 0.05em;
+        color: var(--ivory);
+        line-height: 1.15;
+        margin-bottom: 18px;
+      }
+
+      .gallery-header__title em {
+        font-style: italic;
+        color: var(--gold-light);
+      }
+
+      .gallery-header__rule {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+
+      .gallery-header__rule-line {
+        flex: 1;
+        max-width: 80px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--gold-muted));
+      }
+
+      .gallery-header__rule-line:last-child {
+        background: linear-gradient(90deg, var(--gold-muted), transparent);
+      }
+
+      .gallery-header__rule-diamond {
+        width: 5px;
+        height: 5px;
+        background: var(--gold);
+        transform: rotate(45deg);
+      }
+
+      .gallery-header__desc {
+        font-family: var(--font-body);
+        font-size: 1.05rem;
+        font-style: italic;
+        color: var(--ivory-muted);
+        line-height: 1.7;
+      }
+
+      /* ── Gallery Grid ── */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: auto;
+        gap: 18px;
+        max-width: 1380px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 2;
+      }
+
+      /* ── Card base ── */
+      .gallery-card {
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+        border-radius: 3px;
+        perspective: 900px;
+        transform-style: preserve-3d;
+        box-shadow:
+          0 0 0 1px rgba(201, 168, 76, 0.12),
+          0 8px 40px rgba(0, 0, 0, 0.45);
+        transition:
+          box-shadow 0.5s var(--ease-premium),
+          transform 0.5s var(--ease-premium);
+      }
+
+      .gallery-card:hover {
+        box-shadow:
+          0 0 0 1px rgba(201, 168, 76, 0.55),
+          0 0 28px rgba(201, 168, 76, 0.22),
+          0 20px 60px rgba(0, 0, 0, 0.6);
+        transform: translateY(-6px);
+      }
+
+      /* ── THE FIX: tilt wrapper fills the card via absolute positioning ── */
+      .gallery-card__tilt {
+        position: absolute; /* ← key change: fills card dimensions exactly */
+        inset: 0;
+        transition: transform 0.55s var(--ease-premium);
+        transform-style: preserve-3d;
+      }
+
+      /* ── Image wrapper fills tilt wrapper ── */
+      .gallery-card__img-wrap {
+        position: relative;
+        width: 100%;
+        height: 100%; /* ← inherits from tilt, which inherits from card */
+        overflow: hidden;
+      }
+
+      /* ── Image always covers its container, never distorts ── */
+      .gallery-card__img {
+        display: block;
+        width: 100%;
+        height: 100%; /* ← fills wrapper */
+        object-fit: cover; /* ← crops to fit, never stretches */
+        object-position: center;
+        transition:
+          transform 0.7s var(--ease-premium),
+          filter 0.5s;
+        filter: brightness(0.82) saturate(0.88);
+        transform-origin: center;
+      }
+
+      .gallery-card:hover .gallery-card__img {
+        transform: scale(1.08);
+        filter: brightness(0.65) saturate(0.75);
+      }
+
+      /* Gold shimmer overlay on image */
+      .gallery-card__img-wrap::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 60% 45% at 35% 30%,
+            rgba(201, 168, 76, 0.1) 0%,
+            transparent 70%
+          ),
+          radial-gradient(
+            ellipse 40% 35% at 70% 75%,
+            rgba(201, 168, 76, 0.06) 0%,
+            transparent 65%
+          );
+        mix-blend-mode: screen;
+        pointer-events: none;
+      }
+
+      /* Cinematic overlay */
+      .gallery-card__overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          170deg,
+          transparent 30%,
+          rgba(10, 20, 14, 0.35) 60%,
+          rgba(10, 20, 14, 0.88) 100%
+        );
+        opacity: 0;
+        transition: opacity 0.45s var(--ease-premium);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 28px 26px 26px;
+        z-index: 2;
+      }
+
+      .gallery-card:hover .gallery-card__overlay {
+        opacity: 1;
+      }
+
+      /* Gold frame corners */
+      .gallery-card__frame {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 3;
+      }
+
+      .gallery-card__frame::before,
+      .gallery-card__frame::after {
+        content: "";
+        position: absolute;
+        transition: all 0.45s var(--ease-premium);
+      }
+
+      .gallery-card__frame::before {
+        top: 14px;
+        left: 14px;
+        width: 0;
+        height: 0;
+        border-top: 1.5px solid var(--gold);
+        border-left: 1.5px solid var(--gold);
+      }
+
+      .gallery-card__frame::after {
+        bottom: 14px;
+        right: 14px;
+        width: 0;
+        height: 0;
+        border-bottom: 1.5px solid var(--gold);
+        border-right: 1.5px solid var(--gold);
+      }
+
+      .gallery-card:hover .gallery-card__frame::before,
+      .gallery-card:hover .gallery-card__frame::after {
+        width: 30px;
+        height: 30px;
+      }
+
+      /* Category tag */
+      .gallery-card__category {
+        font-family: var(--font-sans);
+        font-size: 0.6rem;
+        font-weight: 300;
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 6px;
+        transform: translateY(10px);
+        opacity: 0;
+        transition:
+          transform 0.4s 0.06s var(--ease-premium),
+          opacity 0.4s 0.06s;
+      }
+
+      .gallery-card:hover .gallery-card__category {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      /* Card title */
+      .gallery-card__title {
+        font-family: var(--font-body);
+        font-size: 1.25rem;
+        font-weight: 300;
+        font-style: italic;
+        color: var(--ivory);
+        letter-spacing: 0.03em;
+        line-height: 1.2;
+        transform: translateY(12px);
+        opacity: 0;
+        transition:
+          transform 0.4s 0.1s var(--ease-premium),
+          opacity 0.4s 0.1s;
+      }
+
+      .gallery-card:hover .gallery-card__title {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      /* Gold divider line inside card */
+      .gallery-card__divider {
+        width: 0;
+        height: 1px;
+        background: linear-gradient(90deg, var(--gold), transparent);
+        margin: 8px 0 0;
+        transition: width 0.4s 0.16s var(--ease-premium);
+        opacity: 0.7;
+      }
+
+      .gallery-card:hover .gallery-card__divider {
+        width: 44px;
+      }
+
+      /* ── Placeholder gradients (used when no real image) ── */
+      .gallery-card--1 .gallery-card__img {
+        background: linear-gradient(
+          135deg,
+          #1a2e20 0%,
+          #0d1a11 30%,
+          #2b3d2a 55%,
+          #111e16 100%
+        );
+      }
+      .gallery-card--2 .gallery-card__img {
+        background: linear-gradient(
+          145deg,
+          #1c1a12 0%,
+          #2a2416 40%,
+          #1a180f 70%,
+          #0d0c08 100%
+        );
+      }
+      .gallery-card--3 .gallery-card__img {
+        background: linear-gradient(
+          120deg,
+          #0e1e16 0%,
+          #16291d 45%,
+          #0a1510 100%
+        );
+      }
+      .gallery-card--4 .gallery-card__img {
+        background: linear-gradient(
+          160deg,
+          #111b14 0%,
+          #1e2f1f 50%,
+          #0c1510 100%
+        );
+      }
+      .gallery-card--5 .gallery-card__img {
+        background: linear-gradient(
+          130deg,
+          #201e13 0%,
+          #2e2a18 45%,
+          #161410 100%
+        );
+      }
+      .gallery-card--6 .gallery-card__img {
+        background: linear-gradient(
+          150deg,
+          #0d1b14 0%,
+          #14231a 40%,
+          #091210 100%
+        );
+      }
+      .gallery-card--7 .gallery-card__img {
+        background: linear-gradient(
+          140deg,
+          #1a1710 0%,
+          #26221a 50%,
+          #0e0d09 100%
+        );
+      }
+      .gallery-card--8 .gallery-card__img {
+        background: linear-gradient(
+          125deg,
+          #0f1d14 0%,
+          #162819 50%,
+          #08120e 100%
+        );
+      }
+
+      /* ── Grid placements ── */
+      .gallery-card--1 {
+        grid-column: 1 / 8;
+        grid-row: 1;
+        min-height: 520px;
+      }
+      .gallery-card--2 {
+        grid-column: 8 / 13;
+        grid-row: 1;
+        min-height: 250px;
+      }
+      .gallery-card--3 {
+        grid-column: 8 / 13;
+        grid-row: 2;
+        min-height: 250px;
+      }
+      .gallery-card--4 {
+        grid-column: 1 / 5;
+        grid-row: 2;
+        min-height: 340px;
+      }
+      .gallery-card--5 {
+        grid-column: 5 / 8;
+        grid-row: 2;
+        min-height: 340px;
+      }
+      .gallery-card--6 {
+        grid-column: 1 / 6;
+        grid-row: 3;
+        min-height: 290px;
+      }
+      .gallery-card--7 {
+        grid-column: 6 / 10;
+        grid-row: 3;
+        min-height: 290px;
+      }
+      .gallery-card--8 {
+        grid-column: 10 / 13;
+        grid-row: 3;
+        min-height: 290px;
+      }
+
+      /* ── Gallery Stats Strip ── */
+      .gallery-strip {
+        max-width: 1380px;
+        margin: 52px auto 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        position: relative;
+        z-index: 2;
+      }
+
+      .gallery-strip::before {
+        content: "";
+        position: absolute;
+        top: -26px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 220px;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold-muted),
+          transparent
+        );
+      }
+
+      .gallery-strip__item {
+        text-align: center;
+      }
+
+      .gallery-strip__num {
+        font-family: var(--font-display);
+        font-size: 1.9rem;
+        font-weight: 400;
+        color: var(--gold);
+        letter-spacing: 0.04em;
+        line-height: 1;
+      }
+
+      .gallery-strip__label {
+        font-family: var(--font-sans);
+        font-size: 0.62rem;
+        font-weight: 300;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--ivory-muted);
+        margin-top: 5px;
+      }
+
+      .gallery-strip__sep {
+        width: 1px;
+        height: 36px;
+        background: linear-gradient(
+          to bottom,
+          transparent,
+          var(--gold-muted),
+          transparent
+        );
+        opacity: 0.4;
+      }
+
+      /* ── CTA Button ── */
+      .gallery-cta {
+        text-align: center;
+        margin-top: 60px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .gallery-cta__btn {
+        display: inline-block;
+        font-family: var(--font-sans);
+        font-size: 0.7rem;
+        font-weight: 300;
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        color: var(--gold);
+        text-decoration: none;
+        padding: 16px 48px;
+        border: 1px solid rgba(201, 168, 76, 0.35);
+        position: relative;
+        transition:
+          color 0.4s,
+          border-color 0.4s;
+        overflow: hidden;
+      }
+
+      .gallery-cta__btn::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: var(--gold);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.45s var(--ease-premium);
+        z-index: -1;
+      }
+
+      .gallery-cta__btn:hover {
+        color: var(--deep-green);
+        border-color: var(--gold);
+      }
+      .gallery-cta__btn:hover::before {
+        transform: scaleX(1);
+      }
+
+      /* ══════════════════════════════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════════════════════════════ */
+
+      @media (max-width: 1100px) {
+        .gallery-grid {
+          grid-template-columns: repeat(6, 1fr);
+        }
+        .gallery-card--1 {
+          grid-column: 1 / 7;
+          grid-row: 1;
+          min-height: 400px;
+        }
+        .gallery-card--2 {
+          grid-column: 1 / 4;
+          grid-row: 2;
+          min-height: 260px;
+        }
+        .gallery-card--3 {
+          grid-column: 4 / 7;
+          grid-row: 2;
+          min-height: 260px;
+        }
+        .gallery-card--4 {
+          grid-column: 1 / 3;
+          grid-row: 3;
+          min-height: 280px;
+        }
+        .gallery-card--5 {
+          grid-column: 3 / 5;
+          grid-row: 3;
+          min-height: 280px;
+        }
+        .gallery-card--6 {
+          grid-column: 5 / 7;
+          grid-row: 3;
+          min-height: 280px;
+        }
+        .gallery-card--7 {
+          grid-column: 1 / 4;
+          grid-row: 4;
+          min-height: 260px;
+        }
+        .gallery-card--8 {
+          grid-column: 4 / 7;
+          grid-row: 4;
+          min-height: 260px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .breadcrumb-section {
+          padding: 70px 24px 60px;
+        }
+        .gallery-section {
+          padding: 80px 20px 90px;
+        }
+        .gallery-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 12px;
+        }
+        .gallery-card--1 {
+          grid-column: 1 / 3;
+          min-height: 320px;
+          grid-row: auto;
+        }
+        .gallery-card--2 {
+          grid-column: 1 / 2;
+          min-height: 220px;
+          grid-row: auto;
+        }
+        .gallery-card--3 {
+          grid-column: 2 / 3;
+          min-height: 220px;
+          grid-row: auto;
+        }
+        .gallery-card--4 {
+          grid-column: 1 / 2;
+          min-height: 220px;
+          grid-row: auto;
+        }
+        .gallery-card--5 {
+          grid-column: 2 / 3;
+          min-height: 220px;
+          grid-row: auto;
+        }
+        .gallery-card--6 {
+          grid-column: 1 / 3;
+          min-height: 240px;
+          grid-row: auto;
+        }
+        .gallery-card--7 {
+          grid-column: 1 / 2;
+          min-height: 200px;
+          grid-row: auto;
+        }
+        .gallery-card--8 {
+          grid-column: 2 / 3;
+          min-height: 200px;
+          grid-row: auto;
+        }
+        .gallery-strip {
+          gap: 24px;
+        }
+        .gallery-strip__sep {
+          display: none;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .gallery-grid {
+          grid-template-columns: 1fr;
+          gap: 10px;
+        }
+        .gallery-card--1,
+        .gallery-card--2,
+        .gallery-card--3,
+        .gallery-card--4,
+        .gallery-card--5,
+        .gallery-card--6,
+        .gallery-card--7,
+        .gallery-card--8 {
+          grid-column: 1 / 2;
+          min-height: 240px;
+          grid-row: auto;
+        }
+        .gallery-header__title {
+          font-size: 1.8rem;
+        }
+        .breadcrumb__heading {
+          font-size: 2.2rem;
+        }
+      }
+
+      /* ── Entrance animations ── */
+      @keyframes card-reveal {
+        from {
+          opacity: 0;
+          transform: translateY(36px) scale(0.97);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .gallery-card {
+        opacity: 0;
+        animation: card-reveal 0.75s var(--ease-premium) forwards;
+      }
+
+      .gallery-card--1 {
+        animation-delay: 0.1s;
+      }
+      .gallery-card--2 {
+        animation-delay: 0.2s;
+      }
+      .gallery-card--3 {
+        animation-delay: 0.28s;
+      }
+      .gallery-card--4 {
+        animation-delay: 0.36s;
+      }
+      .gallery-card--5 {
+        animation-delay: 0.44s;
+      }
+      .gallery-card--6 {
+        animation-delay: 0.52s;
+      }
+      .gallery-card--7 {
+        animation-delay: 0.6s;
+      }
+      .gallery-card--8 {
+        animation-delay: 0.68s;
+      }
+
+      @keyframes section-in {
+        from {
+          opacity: 0;
+          transform: translateY(22px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .gallery-section {
+        animation: section-in 0.9s 0.15s var(--ease-premium) both;
+      }
+    </style>
+
+    <!-- ══════════════════════════════════════════════════════════════════
+       SECTION 1 — BREADCRUMB
+  ══════════════════════════════════════════════════════════════════ -->
+    <section class="breadcrumb-section" aria-label="Page breadcrumb">
+      <div class="breadcrumb__inner">
+        <p class="breadcrumb__studio-label">
+          <span></span>Whitenblack Photography<span></span>
+        </p>
+
+        <h1 class="breadcrumb__heading">Wedding <em>Photography</em></h1>
+
+        <div class="breadcrumb__divider">
+          <span class="breadcrumb__divider-diamond"></span>
+        </div>
+
+        <nav class="breadcrumb__trail" aria-label="Breadcrumb navigation">
+          <a href="#" class="breadcrumb__crumb">Home</a>
+          <span class="breadcrumb__sep" aria-hidden="true">&#8250;</span>
+          <a href="#" class="breadcrumb__crumb">Services</a>
+          <span class="breadcrumb__sep" aria-hidden="true">&#8250;</span>
+          <span
+            class="breadcrumb__crumb breadcrumb__crumb--active"
+            aria-current="page"
+            >Wedding Photography</span
+          >
+        </nav>
+      </div>
+      <div class="breadcrumb__bottom-line" aria-hidden="true"></div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════
+       SECTION 2 — PREMIUM GALLERY
+  ══════════════════════════════════════════════════════════════════ -->
+    <section class="gallery-section" aria-label="Photography portfolio gallery">
+      <!-- Header -->
+      <header class="gallery-header">
+        <p class="gallery-header__kicker">Our Portfolio</p>
+        <h2 class="gallery-header__title">
+          Moments Crafted<br />Into <em>Timeless Stories</em>
+        </h2>
+        <div class="gallery-header__rule" aria-hidden="true">
+          <span class="gallery-header__rule-line"></span>
+          <span class="gallery-header__rule-diamond"></span>
+          <span class="gallery-header__rule-line"></span>
+        </div>
+        <p class="gallery-header__desc">
+          Every frame tells a story — captured in cinematic light,<br />preserved
+          for a lifetime.
+        </p>
+      </header>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" role="list">
+        <!-- Card 1 — Wedding -->
+        <article
+          class="gallery-card gallery-card--1"
+          role="listitem"
+          tabindex="0"
+          aria-label="Wedding ceremony photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\port\port-7.png"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Wedding</span>
+            <h3 class="gallery-card__title">The Sacred Vows</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+
+        <!-- Card 2 — Engagement -->
+        <article
+          class="gallery-card gallery-card--2"
+          role="listitem"
+          tabindex="0"
+          aria-label="Engagement photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\photo-gallery\gallery-2.png"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Engagement</span>
+            <h3 class="gallery-card__title">Golden Twilight</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+
+        <!-- Card 3 — Reception -->
+        <article
+          class="gallery-card gallery-card--3"
+          role="listitem"
+          tabindex="0"
+          aria-label="Reception photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\photo-gallery\gallery-9.jpg"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Reception</span>
+            <h3 class="gallery-card__title">Celebration & Light</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+
+        <!-- Card 4 — Candid -->
+        <article
+          class="gallery-card gallery-card--4"
+          role="listitem"
+          tabindex="0"
+          aria-label="Candid moments photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\photo-gallery\gallery-3.png"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Candid Moments</span>
+            <h3 class="gallery-card__title">Unscripted Joy</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+
+        <!-- Card 5 — Couple Portraits -->
+        <article
+          class="gallery-card gallery-card--5"
+          role="listitem"
+          tabindex="0"
+          aria-label="Couple portraits photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\photo-gallery\gallery-4.jpg"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Couple Portraits</span>
+            <h3 class="gallery-card__title">Just The Two</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+
+        <!-- Card 6 — Traditional Events -->
+        <article
+          class="gallery-card gallery-card--6"
+          role="listitem"
+          tabindex="0"
+          aria-label="Traditional events photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\photo-gallery\gallery-8.png"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Traditional Events</span>
+            <h3 class="gallery-card__title">Heritage & Ritual</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+
+        <!-- Card 7 — Engagement -->
+        <article
+          class="gallery-card gallery-card--7"
+          role="listitem"
+          tabindex="0"
+          aria-label="Engagement session photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\photo-gallery\gallery-6.png"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Engagement</span>
+            <h3 class="gallery-card__title">Whispered Promises</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+
+        <!-- Card 8 — Wedding -->
+        <article
+          class="gallery-card gallery-card--8"
+          role="listitem"
+          tabindex="0"
+          aria-label="Wedding detail photography"
+        >
+          <div class="gallery-card__tilt">
+            <div class="gallery-card__img-wrap">
+              <img
+                src="assets\img\photo-gallery\gallery-7.png"
+                alt="Wedding ceremony"
+                class="gallery-card__img"
+              />
+            </div>
+          </div>
+          <div class="gallery-card__overlay">
+            <span class="gallery-card__category">Wedding</span>
+            <h3 class="gallery-card__title">The Details</h3>
+            <span class="gallery-card__divider"></span>
+          </div>
+          <div class="gallery-card__frame" aria-hidden="true"></div>
+        </article>
+      </div>
+      <!-- /gallery-grid -->
+
+      <!-- Stats strip -->
+
+      <!-- CTA -->
+      <div class="gallery-cta">
+        <a
+          href="#"
+          class="gallery-cta__btn"
+          aria-label="View full portfolio gallery"
+        >
+          View Full Portfolio
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══ FINAL CTA ═══ -->
+    <!-- ═══ FINAL CTA ═══ -->
+    <section id="finalcta" aria-labelledby="cta-title">
+      <div class="finalcta-inner">
+        <span class="section-label">Ready to Begin?</span>
+        <h2 id="cta-title">
+          Let's Make Your<br /><em>Special Day</em> Unforgettable
+        </h2>
+        <p>
+          Dates fill quickly — especially during wedding season. Reach out today
+          and let's start crafting your story together.
+        </p>
+        <div class="finalcta-btns">
+          <a href="enquiry.html" class="btn-gold-lg">Book Your Date Now</a>
+          <a
+            href="https://wa.me/919344083973?text=Hi%20I%20need%20more%20details"
+            class="btn-whatsapp"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+              />
+            </svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer aria-label="Site Footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#" class="logo">
+              <div class="logo-mark">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 6l-4 4h3v6h2v-6h3z" />
+                </svg>
+              </div>
+              <div class="logo-text">
+                <span class="logo-name">WHITENBLACK</span>
+                <span class="logo-tagline"
+                  >Photography &amp; Bridal Makeup</span
+                >
+              </div>
+            </a>
+            <p>
+              Crafting timeless wedding memories through photography and
+              artistry — serving couples across South India since 2018.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="photo.html">Photography</a></li>
+              <li><a href="makeup.html">Bridal Makeup</a></li>
+              <!-- <li><a href="#testimonials">Reviews</a></li> -->
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#services">Wedding Photography</a></li>
+              <li><a href="#services">Engagement Shoots</a></li>
+              <li><a href="#services">Bridal Makeup</a></li>
+              <li><a href="#services">Pre-Wedding Shoot</a></li>
+              <!-- <li><a href="#services">Maternity Sessions</a></li> -->
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <ul>
+              <li>
+                <a href="tel:+919876543210">
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="currentColor"
+                    style="
+                      margin-right: 8px;
+                      vertical-align: middle;
+                      flex-shrink: 0;
+                    "
+                  >
+                    <path
+                      d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"
+                    />
+                  </svg>
+                  +91 98765 43210
+                </a>
+              </li>
+              <li>
+                <a href="mailto:hello@lumierestudio.in">
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="currentColor"
+                    style="
+                      margin-right: 8px;
+                      vertical-align: middle;
+                      flex-shrink: 0;
+                    "
+                  >
+                    <path
+                      d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                    />
+                  </svg>
+                  blackandwhite@gmail.com
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://maps.google.com/?q=49,+3rd+cross+street,+Vaithiyalingam+Salai,+Neelankarai,+Chennai,+Tamil+Nadu+600115"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="currentColor"
+                    style="
+                      margin-right: 8px;
+                      vertical-align: middle;
+                      flex-shrink: 0;
+                      margin-top: 3px;
+                    "
+                  >
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"
+                    />
+                  </svg>
+                  <span
+                    >49, 3rd Cross Street,<br />Vaithiyalingam Salai,<br />Neelankarai,
+                    Chennai,<br />Tamil Nadu 600115</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Whitenblack. All rights reserved.</span>
+          <span class="text-white">Developed by STRIVA</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const ham = document.getElementById("hamburger");
+      const mobileNav = document.getElementById("mobile-nav");
+      ham.addEventListener("click", () => {
+        const open = mobileNav.classList.toggle("open");
+        ham.classList.toggle("open", open);
+        ham.setAttribute("aria-expanded", open);
+      });
+      document.querySelectorAll(".mobile-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileNav.classList.remove("open");
+          ham.classList.remove("open");
+          ham.setAttribute("aria-expanded", false);
+        });
+      });
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest("#site-header")) {
+          mobileNav.classList.remove("open");
+          ham.classList.remove("open");
+          ham.setAttribute("aria-expanded", false);
+        }
+      });
+      const header = document.getElementById("site-header");
+      window.addEventListener("scroll", () => {
+        header.style.background =
+          window.scrollY > 60 ? "rgba(18,32,18,0.98)" : "rgba(26,46,26,0.96)";
+      });
+    </script>
+    <script>
+      /* ── Subtle 3D tilt on mouse move ───────────────────────────────── */
+      document.querySelectorAll(".gallery-card").forEach((card) => {
+        const tilt = card.querySelector(".gallery-card__tilt");
+        if (!tilt) return;
+
+        card.addEventListener("mousemove", (e) => {
+          const rect = card.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const dx = (e.clientX - cx) / (rect.width / 2);
+          const dy = (e.clientY - cy) / (rect.height / 2);
+          const rotX = -dy * 4; /* ±4° */
+          const rotY = dx * 4;
+          tilt.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+        });
+
+        card.addEventListener("mouseleave", () => {
+          tilt.style.transform = "rotateX(0deg) rotateY(0deg)";
+        });
+
+        /* Keyboard accessibility */
+        card.addEventListener("focus", () => {
+          card.style.setProperty("--card-elevation", "1");
+        });
+        card.addEventListener("blur", () => {
+          card.style.removeProperty("--card-elevation");
+        });
+      });
+
+      /* ── Intersection Observer for staggered entrance ──────────────── */
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.animationPlayState = "running";
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08 },
+      );
+
+      document.querySelectorAll(".gallery-card").forEach((c) => {
+        c.style.animationPlayState = "paused";
+        observer.observe(c);
+      });
+    </script>
+    <div class="wb-social-float">
+      <a
+        href="https://wa.me/919344083973?text=Hi%20I%20need%20more%20details"
+        target="_blank"
+        class="wb-social-icon wb-whatsapp"
+      >
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <a
+        href="https://www.instagram.com/whitenblackphotography?igsh=MnN4dDRnbnZxYTE2"
+        target="_blank"
+        class="wb-social-icon wb-instagram"
+      >
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </body>
+</html>

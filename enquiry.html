@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Whitenblack Studio | Wedding Photography & Bridal Makeup in Chennai
+    </title>
+
+    <meta
+      name="description"
+      content="Whitenblack Studio in Neelankarai, Chennai offers professional wedding photography, bridal makeup, candid photography, event photography, hairstyle services, and saree draping for weddings and special occasions."
+    />
+
+    <meta
+      name="keywords"
+      content="Wedding Photography Chennai, Bridal Makeup Chennai, Candid Photography, Wedding Photographer in Neelankarai, Bridal Makeup Artist Chennai, Event Photography, Hairstyle Services, Saree Draping, Whitenblack Studio"
+    />
+
+    <meta name="author" content="Whitenblack Studio" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="assets/css/themify-icons.css" rel="stylesheet" />
+    <link href="assets/css/flaticon-set.css" rel="stylesheet" />
+    <link href="assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="assets/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="assets/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="assets/css/animate.css" rel="stylesheet" />
+    <link href="assets/css/validnavs.css" rel="stylesheet" />
+    <link href="assets/css/helper.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="assets/css/responsive.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+  </head>
+  <body>
+    <!-- ═══ HEADER ═══ -->
+    <!-- ═══ HEADER ═══ -->
+    <header id="site-header">
+      <div class="header-inner">
+        <!--  LOGO FIXED (IMAGE) -->
+        <a href="#" class="logo" aria-label="Whitenblack Studio Home">
+          <img src="assets/img/logo/logo-2.png" alt="Whitenblack Photography" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main Navigation">
+          <a href="index.html">Home</a>
+
+          <div class="nav-dropdown">
+            <a href="#services">Services ▾</a>
+            <div class="dropdown-menu">
+              <a href="photo.html">Wedding Photography</a>
+              <a href="makeup.html">Bridal Makeup</a>
+              <!-- <a href="#services">Engagement Shoots</a>
+        <a href="#services">Pre-Wedding</a> -->
+            </div>
+          </div>
+
+          <!-- <a href="#gallery">Portfolio</a> -->
+          <a href="#testimonials">Reviews</a>
+          <a href="enquiry.html" class="nav-book-btn">Book Now</a>
+        </nav>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Mobile Navigation"
+        role="navigation"
+      >
+        <a href="#hero" class="mobile-link">Home</a>
+        <a href="photo.html" class="mobile-link">Photography</a>
+        <a href="makeup.html" class="mobile-link">Bridal Makeup</a>
+
+        <a href="#finalcta" class="m-book mobile-link">Book Your Date</a>
+      </nav>
+    </header>
+
+
+<section class="enq-section" aria-label="Enquiry Form">
+  <div class="enq-wrap">
+
+    <!-- Header -->
+    <div class="enq-header">
+      <p class="enq-kicker">Get In Touch</p>
+      <h2 class="enq-title">Begin Your <em>Story With Us</em></h2>
+      <div class="enq-rule" aria-hidden="true">
+        <span class="enq-rule-line"></span>
+        <span class="enq-rule-diamond"></span>
+        <span class="enq-rule-line"></span>
+      </div>
+      <p class="enq-desc">Share a few details and we'll get back to you within 24 hours.</p>
+    </div>
+
+    <!-- Form -->
+<!-- FORM -->
+<form class="enq-form" id="enqForm" action="send-enquiry.php" method="POST">
+
+  <div class="enq-field">
+    <label class="enq-label" for="eq-name">Full Name</label>
+    <input class="enq-input" id="eq-name" name="name" type="text" placeholder="Your full name" required />
+  </div>
+
+  <div class="enq-field">
+    <label class="enq-label" for="eq-phone">Phone Number</label>
+    <input class="enq-input" id="eq-phone" name="phone" type="tel" placeholder="+91 00000 00000" required />
+  </div>
+
+  <div class="enq-field enq-field--full">
+    <label class="enq-label" for="eq-email">Email Address</label>
+    <input class="enq-input" id="eq-email" name="email" type="email" placeholder="hello@example.com" required />
+  </div>
+
+  <div class="enq-field enq-field--full">
+    <label class="enq-label" for="eq-service">Service Required</label>
+
+    <select class="enq-select" id="eq-service" name="service" required>
+      <option value="" disabled selected>Select a service…</option>
+
+      <option value="photography">
+        Wedding Photography
+      </option>
+
+      <option value="makeup">
+        Bridal Makeup
+      </option>
+    </select>
+  </div>
+
+  <div class="enq-field enq-field--full">
+    <label class="enq-label" for="eq-message">Your Message</label>
+
+    <textarea
+      class="enq-textarea"
+      id="eq-message"
+      name="message"
+      placeholder="Tell us about your event — date, venue, any special requests…"
+    ></textarea>
+  </div>
+
+  <div class="enq-submit-wrap">
+    <button type="submit" class="enq-btn">
+      <span>Send Enquiry</span>
+    </button>
+  </div>
+
+</form>
+
+    <!-- Success Message -->
+    <div class="enq-success" id="enqSuccess" aria-live="polite">
+      <div class="enq-success-diamond" aria-hidden="true"></div>
+      <p class="enq-success-title">Thank You</p>
+      <p class="enq-success-desc">We've received your enquiry and will be in touch within 24 hours.</p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+    /* ══════════════════════════════════════════════════════════════════
+   ENQUIRY SECTION
+══════════════════════════════════════════════════════════════════ */
+
+.enq-section {
+  background: #112016;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ambient background texture */
+.enq-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 50% at 15% 20%, rgba(201, 168, 76, 0.04) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 40% at 85% 80%, rgba(201, 168, 76, 0.03) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.enq-wrap {
+  position: relative;
+  z-index: 2;
+  padding: 110px 40px 120px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+/* ── Header ── */
+.enq-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.enq-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: #c9a84c;
+  margin-bottom: 18px;
+  display: block;
+}
+
+.enq-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  color: #f5f0e8;
+  letter-spacing: 0.05em;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.enq-title em {
+  font-style: italic;
+  color: #dfc07a;
+}
+
+.enq-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.enq-rule-line {
+  flex: 1;
+  max-width: 80px;
+  height: 1px;
+  background: rgba(201, 168, 76, 0.35);
+}
+
+.enq-rule-diamond {
+  width: 5px;
+  height: 5px;
+  background: #c9a84c;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.enq-desc {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: rgba(245, 240, 232, 0.6);
+  line-height: 1.7;
+}
+
+/* ── Form Grid ── */
+.enq-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.enq-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.enq-field--full {
+  grid-column: 1 / 3;
+}
+
+.enq-submit-wrap {
+  grid-column: 1 / 3;
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* ── Labels ── */
+.enq-label {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #c9a84c;
+}
+
+/* ── Inputs / Select / Textarea ── */
+.enq-input,
+.enq-select,
+.enq-textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 168, 76, 0.22);
+  border-radius: 2px;
+  color: #f5f0e8;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 14px 18px;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: border-color 0.35s ease, background 0.35s ease;
+}
+
+.enq-input::placeholder,
+.enq-textarea::placeholder {
+  color: rgba(245, 240, 232, 0.28);
+  font-style: italic;
+}
+
+.enq-input:hover,
+.enq-select:hover,
+.enq-textarea:hover {
+  border-color: rgba(201, 168, 76, 0.4);
+}
+
+.enq-input:focus,
+.enq-select:focus,
+.enq-textarea:focus {
+  border-color: rgba(201, 168, 76, 0.75);
+  background: rgba(201, 168, 76, 0.05);
+}
+
+/* ── Select specific ── */
+.enq-select {
+  cursor: pointer;
+  color: rgba(245, 240, 232, 0.5);
+  background-color: rgba(255, 255, 255, 0.04);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='7' viewBox='0 0 11 7'%3E%3Cpath fill='none' stroke='%23c9a84c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' d='M1 1l4.5 4.5L10 1'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  padding-right: 44px;
+}
+
+.enq-select.enq-select--chosen {
+  color: #f5f0e8;
+}
+
+.enq-select option {
+  background: #0a1a0e;
+  color: #f5f0e8;
+}
+
+/* ── Textarea ── */
+.enq-textarea {
+  resize: vertical;
+  min-height: 140px;
+  line-height: 1.7;
+}
+
+/* ── Submit Button ── */
+.enq-btn {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 300;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #c9a84c;
+  background: transparent;
+  padding: 17px 56px;
+  border: 1px solid rgba(201, 168, 76, 0.38);
+  border-radius: 2px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.4s ease, border-color 0.4s ease;
+}
+
+.enq-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #c9a84c;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 0;
+}
+
+.enq-btn span {
+  position: relative;
+  z-index: 1;
+}
+
+.enq-btn:hover {
+  color: #0a1a0e;
+  border-color: #c9a84c;
+}
+
+.enq-btn:hover::before {
+  transform: scaleX(1);
+}
+
+.enq-btn:active {
+  transform: scale(0.98);
+}
+
+/* ── Success Message ── */
+.enq-success {
+  display: none;
+  text-align: center;
+  padding: 60px 20px;
+  animation: enq-fade-in 0.6s ease forwards;
+}
+
+.enq-success-diamond {
+  width: 18px;
+  height: 18px;
+  background: #c9a84c;
+  transform: rotate(45deg);
+  margin: 0 auto 28px;
+}
+
+.enq-success-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 400;
+  color: #f5f0e8;
+  letter-spacing: 0.12em;
+  margin-bottom: 14px;
+}
+
+.enq-success-desc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-style: italic;
+  color: rgba(245, 240, 232, 0.6);
+  line-height: 1.7;
+}
+
+/* ── Validation error state ── */
+.enq-input.enq-error,
+.enq-select.enq-error,
+.enq-textarea.enq-error {
+  border-color: rgba(220, 100, 80, 0.6);
+}
+
+.enq-error-msg {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  color: rgba(220, 120, 100, 0.85);
+  margin-top: -4px;
+  display: none;
+}
+
+.enq-error-msg.visible {
+  display: block;
+}
+
+/* ── Animations ── */
+@keyframes enq-fade-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes enq-section-in {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.enq-section {
+  animation: enq-section-in 0.9s 0.1s ease both;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════════════════════════════ */
+
+@media (max-width: 900px) {
+  .enq-wrap {
+    max-width: 680px;
+    padding: 90px 32px 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .enq-wrap {
+    padding: 80px 24px 90px;
+  }
+
+  .enq-form {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .enq-field--full {
+    grid-column: 1 / 2;
+  }
+
+  .enq-submit-wrap {
+    grid-column: 1 / 2;
+  }
+
+  .enq-header {
+    margin-bottom: 48px;
+  }
+
+  .enq-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .enq-wrap {
+    padding: 60px 18px 70px;
+  }
+
+  .enq-title {
+    font-size: 1.7rem;
+  }
+
+  .enq-desc {
+    font-size: 0.95rem;
+  }
+
+  .enq-input,
+  .enq-select,
+  .enq-textarea {
+    font-size: 0.9rem;
+    padding: 13px 14px;
+  }
+
+  .enq-btn {
+    padding: 16px 32px;
+    font-size: 0.65rem;
+  }
+
+  .enq-success-title {
+    font-size: 1.6rem;
+  }
+}
+</style>
+    
+    <!-- ═══ FOOTER ═══ -->
+    <footer aria-label="Site Footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#" class="logo">
+              <div class="logo-mark">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 6l-4 4h3v6h2v-6h3z" />
+                </svg>
+              </div>
+              <div class="logo-text">
+                <span class="logo-name">WHITENBLACK</span>
+                <span class="logo-tagline"
+                  >Photography &amp; Bridal Makeup</span
+                >
+              </div>
+            </a>
+            <p>
+              Crafting timeless wedding memories through photography and
+              artistry — serving couples across South India since 2018.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="photo.html">Photography</a></li>
+              <li><a href="makeup.html">Bridal Makeup</a></li>
+              <!-- <li><a href="#testimonials">Reviews</a></li> -->
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#services">Wedding Photography</a></li>
+              <li><a href="#services">Engagement Shoots</a></li>
+              <li><a href="#services">Bridal Makeup</a></li>
+              <li><a href="#services">Pre-Wedding Shoot</a></li>
+              <!-- <li><a href="#services">Maternity Sessions</a></li> -->
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <ul>
+              <li>
+                <a href="tel:+919876543210">
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="currentColor"
+                    style="
+                      margin-right: 8px;
+                      vertical-align: middle;
+                      flex-shrink: 0;
+                    "
+                  >
+                    <path
+                      d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"
+                    />
+                  </svg>
+                  +91 98765 43210
+                </a>
+              </li>
+              <li>
+                <a href="mailto:hello@lumierestudio.in">
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="currentColor"
+                    style="
+                      margin-right: 8px;
+                      vertical-align: middle;
+                      flex-shrink: 0;
+                    "
+                  >
+                    <path
+                      d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+                    />
+                  </svg>
+                  blackandwhite@gmail.com
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://maps.google.com/?q=49,+3rd+cross+street,+Vaithiyalingam+Salai,+Neelankarai,+Chennai,+Tamil+Nadu+600115"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="14"
+                    height="14"
+                    fill="currentColor"
+                    style="
+                      margin-right: 8px;
+                      vertical-align: middle;
+                      flex-shrink: 0;
+                      margin-top: 3px;
+                    "
+                  >
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"
+                    />
+                  </svg>
+                  <span
+                    >49, 3rd Cross Street,<br />Vaithiyalingam Salai,<br />Neelankarai,
+                    Chennai,<br />Tamil Nadu 600115</span
+                  >
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Whitenblack. All rights reserved.</span>
+          <span class="text-white">Developed by STRIVA</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const ham = document.getElementById("hamburger");
+      const mobileNav = document.getElementById("mobile-nav");
+      ham.addEventListener("click", () => {
+        const open = mobileNav.classList.toggle("open");
+        ham.classList.toggle("open", open);
+        ham.setAttribute("aria-expanded", open);
+      });
+      document.querySelectorAll(".mobile-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileNav.classList.remove("open");
+          ham.classList.remove("open");
+          ham.setAttribute("aria-expanded", false);
+        });
+      });
+      document.addEventListener("click", (e) => {
+        if (!e.target.closest("#site-header")) {
+          mobileNav.classList.remove("open");
+          ham.classList.remove("open");
+          ham.setAttribute("aria-expanded", false);
+        }
+      });
+      const header = document.getElementById("site-header");
+      window.addEventListener("scroll", () => {
+        header.style.background =
+          window.scrollY > 60 ? "rgba(18,32,18,0.98)" : "rgba(26,46,26,0.96)";
+      });
+    </script>
+    <script>
+      /* ── Subtle 3D tilt on mouse move ───────────────────────────────── */
+      document.querySelectorAll(".gallery-card").forEach((card) => {
+        const tilt = card.querySelector(".gallery-card__tilt");
+        if (!tilt) return;
+
+        card.addEventListener("mousemove", (e) => {
+          const rect = card.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const dx = (e.clientX - cx) / (rect.width / 2);
+          const dy = (e.clientY - cy) / (rect.height / 2);
+          const rotX = -dy * 4; /* ±4° */
+          const rotY = dx * 4;
+          tilt.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+        });
+
+        card.addEventListener("mouseleave", () => {
+          tilt.style.transform = "rotateX(0deg) rotateY(0deg)";
+        });
+
+        /* Keyboard accessibility */
+        card.addEventListener("focus", () => {
+          card.style.setProperty("--card-elevation", "1");
+        });
+        card.addEventListener("blur", () => {
+          card.style.removeProperty("--card-elevation");
+        });
+      });
+
+      /* ── Intersection Observer for staggered entrance ──────────────── */
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.animationPlayState = "running";
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08 },
+      );
+
+      document.querySelectorAll(".gallery-card").forEach((c) => {
+        c.style.animationPlayState = "paused";
+        observer.observe(c);
+      });
+    </script>
+    <div class="wb-social-float">
+      <a
+        href="https://wa.me/919344083973?text=Hi%20I%20need%20more%20details"
+        target="_blank"
+        class="wb-social-icon wb-whatsapp"
+      >
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <a
+        href="https://www.instagram.com/whitenblackphotography?igsh=MnN4dDRnbnZxYTE2"
+        target="_blank"
+        class="wb-social-icon wb-instagram"
+      >
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </body>
+</html>
